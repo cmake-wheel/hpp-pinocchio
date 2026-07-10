@@ -61,7 +61,7 @@ endmacro(ADD_TESTCASE)
 
 add_testcase(frame)
 add_testcase(tconfiguration)
-add_testcase(device)
+# add_testcase(device) # TODO: boost serialization error with cmeel
 add_testcase(urdf)
 add_testcase(liegroup-element)
 add_testcase(print)
